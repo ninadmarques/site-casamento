@@ -24,8 +24,8 @@ export const story = {
     {
       kicker: 'Chapter Two',
       title: 'No beer, just Strauss',
-      image: '/images/story/the-proposal-photo.jpg',
-      alt: 'Marina and Hans holding hands on a terrace',
+      image: '/images/story/proposal-mountains.jpg',
+      alt: 'Marina and Hans smiling with mountains in the background',
       text: [
         "Being the gentleman he is, Hans first asked for Marina’s parents’ blessing before proposing to her.",
         "A few months later, the moment finally came. He had a ring, a dream, and no plan.",
