@@ -14,9 +14,9 @@ export const story = {
       alt: 'Marina and Hans at a bar counter',
       text: [
         'If you\'re here on this website, you probably already know that it all started with a loud “Hasseröder!”',
-        'Hans was waiting for his beer when, out of nowhere, a very energetic Brazilian girl ordered a beer at the top of her lungs, without even realising how loud she was being.',
-        'Marina had spent the evening trying to learn how to pronounce “Hasseröder” — quite a challenge for her at the time — and the bartender had challenged her to say it again!',
-        'Somehow, Hans liked that energy and decided to approach her, which made her a little embarrassed. They completely forgot about their friends and spent over an hour talking to each other.',
+        'He was waiting for his beer when, out of nowhere, a very energetic Brazilian girl ordered a beer at the top of her lungs, without even realising how loud she was being.',
+        'She had spent the evening trying to learn how to pronounce “Hasseröder” — quite a challenge for her at the time — and the bartender had challenged her to say it again!',
+        'Somehow, he liked that energy and decided to approach her, which made her a little embarrassed. They completely forgot about their friends and spent over an hour talking to each other.',
         'A week later, they had their first date at the very same billiard hall, but this time, just the two of them.',
         'And from that day on, they never stopped seeing each other.',
       ],
@@ -27,7 +27,7 @@ export const story = {
       image: '/images/story/proposal-mountains.jpg',
       alt: 'Marina and Hans smiling with mountains in the background',
       text: [
-        "Being the gentleman he is, Hans first asked for Marina’s parents’ blessing before proposing to her.",
+        "Being the gentleman he is, he first asked for her parents’ blessing before proposing to her.",
         "A few months later, the moment finally came. He had a ring, a dream, and no plan.",
         "They were at Oktoberfest, but making beer part of another important milestone in their love story seemed a little too predictable!",
         "After Oktoberfest, they headed to the mountains, staying in a small village near the Austrian Tyrol.",
@@ -41,8 +41,8 @@ export const story = {
       image: '/images/story/frascati-rome.jpg',
       alt: 'Marina and Hans smiling in front of the Colosseum in Rome',
       text: [
-        "Rome was one of the first places Hans and Marina travelled to together, to celebrate their second anniversary.",
-        "Between Hans's passion for history and politics and Marina's fascination with Italian cuisine, they found themselves discovering the joys of each other's passions. History, food, and good wine soon became shared interests.",
+        "Rome was one of the first places they travelled to together, to celebrate their second anniversary.",
+        "Between his passion for history and politics and her fascination with Italian cuisine, they found themselves discovering the joys of each other's passions. History, food, and good wine soon became shared interests.",
         "Over time, Italy — and Rome in particular — became a place where they felt a little at home, too.",
         "When it came to choosing where to get married, the beauty of Frascati and its vineyards made the decision an easy one.",
         "And, as Hans put it: “Rather than overpriced cold schnitzel and warm beer, let's have hot pasta and good wine in Italy!”",
