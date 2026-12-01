@@ -194,19 +194,6 @@ p { margin: 0 0 1em; }
 .chapter--flip .chapter__img { order: 2; }
 .chapter__img { margin: 0; padding: 18px; }
 .chapter__img .frame { padding: 16px; background: var(--paper); box-shadow: 0 24px 50px -28px rgba(66, 77, 51, 0.4); }
-.chapter:first-of-type .chapter__img .frame {
-  --frame-mat: linear-gradient(145deg, #ddc69b, var(--gold) 44%, #9a744b 78%, #cbb085);
-  --frame-corner: var(--paper) calc(var(--r) - 0.5px), transparent var(--r);
-  padding: clamp(16px, 2vw, 22px);
-  background:
-    radial-gradient(circle at 0 0, var(--frame-corner)) top left,
-    radial-gradient(circle at 100% 0, var(--frame-corner)) top right,
-    radial-gradient(circle at 0 100%, var(--frame-corner)) bottom left,
-    radial-gradient(circle at 100% 100%, var(--frame-corner)) bottom right,
-    var(--frame-mat);
-  background-size: 50% 50%, 50% 50%, 50% 50%, 50% 50%, 100% 100%;
-  background-repeat: no-repeat;
-}
 .chapter__img img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
 .chapter__text h3 { font-size: clamp(2rem, 4.4vw, 3rem); margin-bottom: 1rem; }
 .chapter__text p:not(.eyebrow) { color: var(--ink); max-width: 46ch; }
