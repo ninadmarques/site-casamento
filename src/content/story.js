@@ -24,8 +24,8 @@ export const story = {
     {
       kicker: 'Chapter Two',
       title: 'The Proposal',
-      image: '/images/story/story-02-the-proposal.svg',
-      alt: 'Placeholder illustration of two people at sunset',
+      image: '/images/story/the-proposal-photo.jpg',
+      alt: 'Marina and Hans holding hands on a terrace',
       text: [
         'Tell guests how the question was asked. Was it a surprise? Was there a ring hidden in a pocket, a trail of olive branches, a very nervous speech?',
         'This is your moment to be romantic, funny, or both.',
