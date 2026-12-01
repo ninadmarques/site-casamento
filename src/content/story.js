@@ -41,7 +41,7 @@ export const story = {
       image: '/images/story/frascati-rome.jpg',
       alt: 'Marina and Hans smiling in front of the Colosseum in Rome',
       text: [
-        "Rome was one of the first places Hans and Marina travelled to together, to celebrate their first anniversary.",
+        "Rome was one of the first places Hans and Marina travelled to together, to celebrate their second anniversary.",
         "Between Hans's passion for history and politics and Marina's fascination with Italian cuisine, they found themselves discovering the joys of each other's passions. History, food, and good wine soon became shared interests.",
         "Over time, Italy — and Rome in particular — became a place where they felt a little at home, too.",
         "When it came to choosing where to get married, the beauty of Frascati and its vineyards made the decision an easy one.",
