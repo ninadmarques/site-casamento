@@ -9,12 +9,16 @@ export const story = {
   chapters: [
     {
       kicker: 'Chapter One',
-      title: 'How We Met',
+      title: 'A beer, a shout, and a love story',
       image: '/images/story/how-we-met-photo.jpg',
       alt: 'Marina and Hans at a bar counter',
       text: [
-        'Replace this with the story of the first time you met: where it was, what you were wearing, who said hello first, and what you both remember differently.',
-        'A few honest, warm sentences work best. Guests love the small details — the weather, the song playing, the coffee that went cold.',
+        'If you\'re here on this website, you probably already know that it all started with a loud “Hasseröder!”',
+        'Hans was waiting for his beer when, out of nowhere, a very energetic Brazilian girl ordered a beer at the top of her lungs, without even realising how loud she was being.',
+        'Marina had spent the evening trying to learn how to pronounce “Hasseröder” — quite a challenge for her at the time — and the bartender had challenged her to say it again!',
+        'Somehow, Hans liked that energy and decided to approach her, which made her a little embarrassed. They completely forgot about their friends and spent over an hour talking to each other.',
+        'A week later, they had their first date at the very same billiard hall, but this time, just the two of them.',
+        'And from that day on, they never stopped seeing each other.',
       ],
     },
     {
