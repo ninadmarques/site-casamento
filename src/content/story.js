@@ -29,8 +29,8 @@ export const story = {
       text: [
         "Being the gentleman he is, he first asked for her parents’ blessing before proposing to her.",
         "A few months later, the moment finally came. He had a ring, a dream, and no plan.",
-        "They were at Oktoberfest, but making beer part of another important milestone in their love story seemed a little too predictable!",
-        "After Oktoberfest, they headed to the mountains, staying in a small village near the Austrian Tyrol.",
+        "They had a travel celebration that started at the Oktoberfest, but making beer part of another important milestone in their love story seemed a little too predictable!",
+        "After Oktoberfest, they headed to the mountains, staying in a small village in the Austrian Tyrol.",
         "And there, after a beautiful day at the Zugspitze and a romantic dinner, Hans proposed on their hotel balcony, to the music of Richard Strauss.",
         "It couldn't have been more romantic. ❤️",
       ],
