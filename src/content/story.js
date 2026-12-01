@@ -10,8 +10,8 @@ export const story = {
     {
       kicker: 'Chapter One',
       title: 'How We Met',
-      image: '/images/story/story-01-how-we-met.svg',
-      alt: 'Placeholder illustration of an aperitivo table',
+      image: '/images/story/story-01-how-we-met.jpg',
+      alt: 'Marina and Hans at a bar counter',
       text: [
         'Replace this with the story of the first time you met: where it was, what you were wearing, who said hello first, and what you both remember differently.',
         'A few honest, warm sentences work best. Guests love the small details — the weather, the song playing, the coffee that went cold.',
