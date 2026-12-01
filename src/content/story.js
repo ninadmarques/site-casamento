@@ -10,7 +10,7 @@ export const story = {
     {
       kicker: 'Chapter One',
       title: 'How We Met',
-      image: '/images/story/story-01-how-we-met.jpg',
+      image: '/images/story/how-we-met-photo.jpg',
       alt: 'Marina and Hans at a bar counter',
       text: [
         'Replace this with the story of the first time you met: where it was, what you were wearing, who said hello first, and what you both remember differently.',
